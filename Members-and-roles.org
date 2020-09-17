@@ -1,0 +1,5 @@
+| *Collaborators* | *Obadiah(Student 1)* | *Aastha(Student 2)* | *Hettige(Student 3)* |
+| *Responsibilities* | Initial loading of code into the master. Then sync to the GitHub in the repository. | Resolving Issues and Testing application |  Resolving Issues and Testing application |
+| *Designated branch* | Develop *feat_PersonalInfo* | Develop *feat_Appointments and feat_ContactDetails*  | Develop *feat_ShoppingList* |
+| *Merging order* | Merge code to master. | Merge code to master after Student1 has done the merging.| Merge code to master after Student2 has done the merging. |
+| *Documentation* | Develop wiki pages, website & Team Questions |  Team Questions, and Research | Team Questions, and Research |
