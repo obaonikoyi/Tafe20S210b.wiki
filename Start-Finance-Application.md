@@ -1,0 +1,1 @@
+The given application is an existing open-source application that has completed the development of one functional area such as Finance maintenance. This git repository was created for the addition of multiple new features for the application. This new feature will include extra functions to maintain the Personal Information, Contact Details, Appointments & Shopping List.
